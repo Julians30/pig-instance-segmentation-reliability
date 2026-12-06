@@ -3,10 +3,12 @@
 [![License: MIT](https://img.shields.io/badge/Code%20License-MIT-blue.svg)](LICENSE)
 [![Dataset: CC BY-NC 4.0](https://img.shields.io/badge/Upstream%20Data-CC%20BY--NC%204.0-lightgrey.svg)](DATA_LICENSE.md)
 [![Repository integrity](https://github.com/Julians30/pig-instance-segmentation-reliability/actions/workflows/repository-audit.yml/badge.svg)](.github/workflows/repository-audit.yml)
-[![Status](https://img.shields.io/badge/Status-Manuscript%20in%20preparation-2E6DA4)](#)
+[![Status](https://img.shields.io/badge/Status-Submitted%20%7C%20With%20Editor-2E6DA4)](#)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24252738.svg)](https://doi.org/10.5281/zenodo.24252738)
 
-**Research code and documented experimental artifacts** for the manuscript *Selecting pig instance segmentation models for farm monitoring: compute-matched and date-disjoint evidence from YOLO11, YOLO26 and Mask R-CNN*. The manuscript is **not yet accepted or published**.
+**Research code and documented experimental artifacts** for the manuscript *Selecting pig instance segmentation models for farm monitoring: compute-matched and date-disjoint evidence from YOLO11, YOLO26 and Mask R-CNN*. The manuscript was **submitted to *Machine Vision and Applications* (Springer Nature)**. The last author-reported editorial status (20 November 2026) is **With Editor**. It is **not accepted or published**.
+
+**Editorial status note:** *Machine Vision and Applications* (Springer Nature) · manuscript submitted · **With Editor**, last author-reported snapshot **20 November 2026**. The exact initial submission date and manuscript ID are not stated in this repository. This update changes documentation only.
 
 **Researchers:** Julián Coronel-Reyes and Alexander Haro-Sarango. The repository includes **37 clean Colab notebooks** (numbered 00–33, notebook 25 being the corrected version, plus the complementary compute-matched notebooks **54–56**), frozen date-disjoint split manifests, records of the nine-seed COCO assessment, manuscript-oriented figures and automated integrity checks.
 
@@ -96,7 +98,7 @@ The code publication contains notebook source cells with executed outputs stripp
 
 ## Versioned archive
 
-Version 1.0.0 of this repository is archived in Zenodo: **[https://doi.org/10.5281/zenodo.24252738](https://doi.org/10.5281/zenodo.24252738)** (published 15 November 2026), with the full source snapshot, integrity manifests and supplementary tables S1–S17 / figures S1–S4. See [archive contents and availability](docs/ZENODO_ARCHIVE.md). This is a software/artifact archive; the associated manuscript is in preparation and not yet accepted or published.
+Version 1.0.0 of this repository is archived in Zenodo: **[https://doi.org/10.5281/zenodo.24252738](https://doi.org/10.5281/zenodo.24252738)** (published 15 November 2026), with the full source snapshot, integrity manifests and supplementary tables S1–S17 / figures S1–S4. See [archive contents and availability](docs/ZENODO_ARCHIVE.md). This is a software/artifact archive; the associated manuscript was submitted to *Machine Vision and Applications* and is not yet accepted or published.
 
 ## Code/data availability, citation and licenses
 
