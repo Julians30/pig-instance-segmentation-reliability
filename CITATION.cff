@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: >-
+  Please cite this research software and the original FaroPigSeg dataset publication.
+type: software
+title: Pig Instance Segmentation Reliability Assessment
+license: MIT
+version: 1.0.1
+doi: 10.5281/zenodo.25771335
+date-released: '2026-12-29'
+authors:
+  - family-names: Coronel-Reyes
+    given-names: Julián
+    orcid: 'https://orcid.org/0000-0002-7883-5388'
+    affiliation: Universidad Técnica de Machala
+  - family-names: Haro-Sarango
+    given-names: Alexander
+    orcid: 'https://orcid.org/0000-0001-7398-2760'
+    affiliation: Universidad Peruana Unión
+repository-code: https://github.com/Julians30/pig-instance-segmentation-reliability
+keywords:
+  - precision livestock farming
+  - pig instance segmentation
+  - YOLO11
+  - YOLO26
+  - Mask R-CNN
+  - reliability
